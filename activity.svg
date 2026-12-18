@@ -14,7 +14,7 @@
   <g font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#dce1f2">
     <text x="42" y="151">Web · HTML, CSS, JavaScript e PHP</text>
     <text x="42" y="232">Python · Django</text>
-    <text x="42" y="313">Neo4j · Cypher (recomendação)</text>
+    <text x="42" y="313">Neo4j · Cypher</text>
   </g>
   <g stroke="#30334a" stroke-width="1"><path d="M42 175H938"/><path d="M42 256H938"/><path d="M42 337H938"/></g>
   <rect x="42" y="167" width="780" height="13" rx="7" fill="url(#cyan)" filter="url(#glow)"/>
